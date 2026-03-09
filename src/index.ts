@@ -14,6 +14,8 @@ export type {
   StorageRecommendation,
   SafeBalingThreshold,
   TemperatureAdjustmentOptions,
+  MoistureReading,
+  TrendAnalysisResult,
 } from "./types.js";
 
 // Enums
@@ -32,3 +34,6 @@ export {
   assessFireRisk,
   getStorageRecommendation,
 } from "./utils.js";
+
+// Trend analysis
+export { analyzeMoistureTrend, detectAnomalies } from "./trend.js";

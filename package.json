@@ -1,6 +1,6 @@
 {
   "name": "@adametherzlab/hay-moisture",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Hay moisture calculator — safe baling thresholds and fire risk",
   "type": "module",
   "main": "./dist/index.js",
